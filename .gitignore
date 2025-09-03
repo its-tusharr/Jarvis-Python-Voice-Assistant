@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files created by the assistant
+# Yeh zaroori hai taaki speech.mp3 file GitHub par na jaaye
+*.mp3
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# IDE-specific settings folders
+.vscode/
+.idea/
